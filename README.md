@@ -1,13 +1,16 @@
-# Problem Encoutered
-### No Cameras Attached
+# Integrated Camera (BisonCam) Doesn't Work
+
+## Problem Encoutered
+### 1. No Cameras Attached
 
 ![No Camera Attached](/images/Screenshot%20(72).png)
 
-### No Camera Driver on Device Manager
+### 2. No Camera Driver on Device Manager
 
 ![No Camera Driver](/images/Screenshot%20(73).png)
 
-<br></br>
+## Main solution
+<li>Fn + F10 key (enable/disable)</li>
 
-# Main solution
-## Fn + F10 key (enable/disable)
+## Findings
+### Integrated Camera defaults to disabled/off when laptop turns on
